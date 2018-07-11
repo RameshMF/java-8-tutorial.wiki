@@ -4,7 +4,7 @@ The one-argument _parse(CharSequence)_ method in the _LocalDate_ class uses the 
 String in = ...;
 LocalDate date = LocalDate.parse(in, DateTimeFormatter.BASIC_ISO_DATE);
 ```
-### LocalDate Parsing Example
+### LocalDate Class Formatting and Parsing Example
 ```java
 package com.ramesh.java8.datetime;
 
@@ -49,7 +49,7 @@ Default format of LocalDate = 2018-07-11
 ## Formatting
 The _format(DateTimeFormatter)_ method converts a temporal-based object to a string representation using the specified format. The following code, from the Flight example, converts an instance of ## ZonedDateTime using the format "MMM d yyy hh:mm a". The date is defined in the same manner as was used for the previous parsing example, but this pattern also includes the hour, minutes, and a.m. and p.m. components. 
 
-### Formatting Flight example
+### ZonedDateTime Class Formatting with Flight example
 ```java
 package com.ramesh.java8.datetime;
 
