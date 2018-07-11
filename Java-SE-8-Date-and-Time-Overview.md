@@ -60,3 +60,9 @@ Extended API, primarily for framework and library writers, allowing interoperati
 _java.time.zone_
 
 Classes that support time zones, offsets from time zones, and time zone rules. If working with time zones, most developers will need to use only ZonedDateTime, and ZoneId or ZoneOffset.
+
+https://docs.oracle.com/javase/8/docs/api/java/time/package-summary.html
+https://docs.oracle.com/javase/8/docs/api/java/time/chrono/package-summary.html
+https://docs.oracle.com/javase/8/docs/api/java/time/format/package-summary.html
+https://docs.oracle.com/javase/8/docs/api/java/time/zone/package-summary.html
+https://docs.oracle.com/javase/8/docs/api/java/time/temporal/package-summary.html
