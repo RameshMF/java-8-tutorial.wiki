@@ -61,6 +61,17 @@ _java.time.zone_
 
 Classes that support time zones, offsets from time zones, and time zone rules. If working with time zones, most developers will need to use only ZonedDateTime, and ZoneId or ZoneOffset.
 
+Java 8 Date-Time Classes Overview
+The _java.time_ package contains many classes that your programs can use to represent time and date. This is a very rich API. The key entry points for ISO-based dates are as follows:
+
+* The _Instant_ class provides a machine view of the timeline.
+* The _LocalDate, LocalTime, and LocalDateTime_ classes provide a human view of date and time without any reference to time zone.
+* The _ZoneId, ZoneRules, and ZoneOffset_ classes describe time zones, time zone offsets, and time zone rules.
+* The _ZonedDateTime_ class represents date and time with a time zone. 
+* The _OffsetDateTime and OffsetTime_ classes represent date and time, or time, respectively. These classes take a time zone offset into account.
+* The _Duration_ class measures an amount of time in seconds and nanoseconds.
+* The _Period_ class measures an amount of time using years, months, and days.
+
 https://docs.oracle.com/javase/8/docs/api/java/time/package-summary.html
 https://docs.oracle.com/javase/8/docs/api/java/time/chrono/package-summary.html
 https://docs.oracle.com/javase/8/docs/api/java/time/format/package-summary.html
