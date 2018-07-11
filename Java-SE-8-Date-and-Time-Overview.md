@@ -12,10 +12,25 @@ We will also look at some of the core classes of the new Java 8 project that are
 
 4. The Date-Time API also uses the [Time-Zone Database (TZDB)](https://www.iana.org/time-zones). 
 
-## 2. Issues with the Existing Date/Time APIs
-**Thread Safety** – The Date and Calendar classes are not thread safe, leaving developers to deal with the headache of hard to debug concurrency issues and to write additional code to handle thread safety. On the contrary the new Date and Time APIs introduced in Java 8 are immutable and thread safe, thus taking that concurrency headache away from developers.
-**APIs Design and Ease of Understanding** – The Date and Calendar APIs are poorly designed with inadequate methods to perform day-to-day operations. The new Date/Time APIs is ISO centric and follows consistent domain models for date, time, duration and periods. There are a wide variety of utility methods that support the commonest operations.
-**ZonedDate and Time** – Developers had to write additional logic to handle timezone logic with the old APIs, whereas with the new APIs, handling of timezone can be done with Local and ZonedDate/Time APIs.
+## Java 8 Date-Time API Benefits 
+Here are some of the challenges faced by developers with earlier Java versions:
+
+_Poor API design (for example, months start with 1 and days start with 0)_
+
+_Not thread safe_
+
+_No consistency within the java.util and java.sql classes_
+_No support for internationalization and time zones_
+
+The new _Date and Time API_ was introduced in Java SE 8 with the following solutions:
+
+* The improved API design clearly separates the human-readable date time and machine time.
+
+* The new Date and Time API makes all the classes immutable, which is suitable for the multithreaded environment.
+
+* There is more clarity in the API design level. The methods are clearly defined and perform the same action in all classes.
+
+* The API defines separate classes for Date, Time, DateTime, Timestamp, TimeZone, and so on. The new Date and Time API works with the ISO-8601 calendar. However, you can use the API with non-ISO calendars as well.
 
 ## 3. Date-Time Design Principles
 The Date-Time API was developed using several design principles.
