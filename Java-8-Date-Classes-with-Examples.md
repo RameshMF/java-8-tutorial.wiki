@@ -1,4 +1,4 @@
-The Date-Time API provides four classes that deal exclusively with date information, without respect to time or time zone. * * LocalDate
+The Date-Time API provides four classes that deal exclusively with date information, without respect to time or time zone. * LocalDate
 * YearMonth
 * MonthDay
 * Year
@@ -7,7 +7,7 @@ The Date-Time API provides four classes that deal exclusively with date informat
 A _LocalDate_ represents a _year-month-day_ in the _ISO_ calendar and is useful for representing a date without a time. You might use a _LocalDate_ to track a significant event, such as a birth date or wedding date.
 ### LocalDate class Examples
 
-Example 1: Get local date by passing year,month and dayOfMonth to this method.
+Example 1: Get local date by passing year,month and _dayOfMonth_ to this method.
 ```java
 LocalDate getLocalDateUsingFactoryOfMethod(int year, int month, int dayOfMonth) {
 	return LocalDate.of(year, month, dayOfMonth);
