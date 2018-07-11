@@ -2,6 +2,7 @@ The temporal-based classes in the Date-Time API provide parse methods for parsin
 
 The _DateTimeFormatter_ class provides numerous [predefined formatters](https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html#predefined), or you can define your own.
 
+![](https://github.com/RameshMF/java8-developer-guide/blob/master/predefined-date-formatters.PNG)
 The parse and the format methods throw an exception if a problem occurs during the conversion process. Therefore, your parse code should catch the DateTimeParseException error and your format code should catch the DateTimeException error. For more information on exception handing, see Catching and Handling Exceptions.
 
 ## Parsing
