@@ -67,6 +67,7 @@ The LocalDateTime is used to represent a combination of date and time.
 
 This is the most commonly used class when we need a combination of date and time. The class offers a variety of APIs and we will look at some of the most commonly used ones.
 
+### LocalDateTime Class Examples
 Example 1: An instance of LocalDateTime can be obtained from the system clock similar to LocalDate and LocalTime:
 ```java
 LocalDateTime.now();
@@ -82,7 +83,7 @@ localDateTime.plusDays(1);
 localDateTime.minusHours(2);
 localDateTime.getMonth();
 ```
-Complete Example
+### Complete Example of LocalDateTime Class
 ```java
 public class UseLocalDateTime {
 
