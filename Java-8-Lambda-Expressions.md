@@ -1,7 +1,7 @@
 ## 1. Overview
 In this post, we will discuss the most important feature of _Java 8_ that is Lambda Expressions. We will learn Lambda Expressions with lots of examples by comparing _Java 7_ and _Java 8_ examples.
 
-End of this post, you can download the source code from my [GitHub Repository](https://github.com/RameshMF/java8-developer-guide). This blog can also help to migrate from Java 7 to Java 8.
+You can download the source code from my [GitHub Repository](https://github.com/RameshMF/java8-developer-guide). This blog can also help to migrate from Java 7 to Java 8.
 
 * Lambda Expression facilitates functional programming and simplifies the development a lot.
 * It provides a clear and concise way to represent one method interface using an expression. It is very useful in the collection library. It helps to iterate, filter and extract data from the collection.
@@ -11,8 +11,8 @@ End of this post, you can download the source code from my [GitHub Repository](h
 Lambda expression provides an implementation of the [Java 8 Functional Interface](http://www.javaguides.net/2018/07/java-8-functional-interfaces.html). An interface which has only one abstract method is called a functional interface. Java provides an annotation @FunctionalInterface, which is used to declare an interface as a functional interface.
 
 
-If you have used below interfaces in your projects then you can replace its implementation with Lambda Expression.
-_Runnable, Callable, Comparator, FileFilter, PathMatcher, EventHandler_
+If you have used _Runnable, Callable, Comparator, FileFilter, PathMatcher, EventHandler_ interfaces in your projects then you can replace its implementation with Lambda Expression.
+
 We have a separate post for Functional Interface in detail - [Java 8 Functional Interface](http://www.javaguides.net/2018/07/java-8-functional-interfaces.html).
 ## 2. Why use Lambda Expression
 * To provide the implementation of the [Java 8 Functional Interface](http://www.javaguides.net/2018/07/java-8-functional-interfaces.html).
@@ -201,9 +201,9 @@ public class JLEExampleWithORWithOutReturnKeyword {
   };
   System.out.println(arithmatic.add(100, 200));
  }
-3.7 Java Lambda Expression Example: Multiple Statements
-package com.ramesh.java8.lambda;
-
+```
+### 3.7 Java Lambda Expression Example: Multiple Statements
+```java
 interface IAvarage{  
     double avg(int[] array);  
 }  
