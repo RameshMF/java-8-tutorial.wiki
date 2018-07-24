@@ -1,9 +1,10 @@
-## 1. Functional Interfaces Overview
+## 1. Overview
+**Key points about _functional interface_**:
 1. An Interface that contains exactly one abstract method is known as a _functional interface_.
 
 1. It can have any number of default, static methods but can contain only one abstract method. It can also declare methods of the object class.
 
-1. Functional Interface is also known as _Single Abstract Method Interfaces or SAM Interfaces_. It is a new feature in Java 8, which helps to achieve functional programming approach.
+1. Functional Interface is also known as _Single Abstract Method Interfaces or SAM Interfaces_. It is a new feature in Java 8, which helps to achieve a functional programming approach.
 
 1. A functional interface can extend another interface only when it does not have any abstract method.
 
