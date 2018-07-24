@@ -1,12 +1,14 @@
-# 1. Overview
-Java introduced a new class Optional in JDK 8. It is a public final class and used to deal with NullPointerException in Java application. You must import java.util package to use this class. It provides methods which are used to check the presence of a value for the particular variable.
+## 1. Overview
+Java introduced a new class Optional in _JDK 8_. It is a public final class and used to deal with _NullPointerException_ in Java application. You must import _java.util_ package to use this class. It provides methods which are used to check the presence of a value for the particular variable.
 The purpose of the class is to provide a type-level solution for representing optional values instead of using null references.
 ## 2. Advantages of Java 8 Optional
-Null checks are not required.
-No more NullPointerException at run-time.
-We can develop a clean and neat APIs.
-No more Boilerplate code
+* Null checks are not required.
+* No more NullPointerException at run-time.
+* We can develop a clean and neat APIs.
+* No more Boilerplate code
+
 To get a deeper understanding of why you should care about the Optional class, take a look at the official Oracle’s article.
+
 https://docs.oracle.com/javase/8/docs/api/java/util/Optional.html
 ## 3. Optional Basic Example
 The Optional.ofNullable() method returns a Non-empty Optional if a value present in the given object. Otherwise returns empty Optional. Optionaal.empty() method is useful to create an empty Optional object.
