@@ -229,7 +229,7 @@ public class ConvertListToMap {
 }
 ```
 ## Using Method References in Stream Examples
-```
+```java
 public class MethodReferenceInStream {
  public static void main(String[] args) {
 
