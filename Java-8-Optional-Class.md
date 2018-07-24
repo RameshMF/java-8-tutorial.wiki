@@ -11,7 +11,7 @@ To get a deeper understanding of why you should care about the Optional class, t
 
 https://docs.oracle.com/javase/8/docs/api/java/util/Optional.html
 ## 3. Optional Basic Example
-The Optional.ofNullable() method returns a Non-empty Optional if a value present in the given object. Otherwise returns empty Optional. Optionaal.empty() method is useful to create an empty Optional object.
+The _Optional.ofNullable()_ method returns a Non-empty Optional if a value present in the given object. Otherwise returns empty Optional. _Optionaal.empty()_ method is useful to create an empty Optional object.
 ```java
 import java.util.Optional;
 
@@ -37,7 +37,7 @@ public class OptionalBasicExample {
 ```
 ## 4. Usage of Optional class API'S
 ### 4.1 isPresent() Optional class API
-The isPresent() method returns an Optional with the specified present non-null value.
+The _isPresent()_ method returns an Optional with the specified present non-null value.
 
 Example :
 ```java
@@ -47,7 +47,7 @@ Example :
 }
 ```
 ### 4.2 empty() Optional class API
-An empty() static method returns an empty Optional instance. No value is present for this Optional.
+An _empty()_ static method returns an empty Optional instance. No value is present for this Optional.
 
 Example :
 ```java
