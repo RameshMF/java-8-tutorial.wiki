@@ -1,7 +1,7 @@
-1. Overview
-Java provides a new feature called _method reference_ in Java 8. Method reference is used to refer method of functional interface. It is compact and easy form of lambda expression. Each time when you are using [lambda expression](http://www.javaguides.net/2018/07/java-8-lambda-expressions-in-practice.html) to just referring a method, you can replace your lambda expression with method reference.
+## 1. Overview
+Java provides a new feature called _method reference_ in Java 8. Method reference is used to refer method of the functional interface. It is a compact and easy form of a lambda expression. Each time when you are using [lambda expression](http://www.javaguides.net/2018/07/java-8-lambda-expressions-in-practice.html) to just referring a method, you can replace your lambda expression with method reference.
 
-In this post, we will learn what is method reference, what is it's benefits and what are different types of method references.
+In this post, we will learn what is method reference, what is its benefits and what are different types of method references.
 
 ## 2. Kinds of Method References
 
