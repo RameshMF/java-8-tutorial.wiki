@@ -1,19 +1,21 @@
-## Overview
+## 1. Overview
 Java provides a new additional package in Java 8 called _java.util.stream_. This package consists of classes, interfaces and enum to allows functional-style operations on the elements. You can use stream by importing _java.util.stream_ package in your programs.
 
-### The Stream provides following features:
+### 1.1 The Stream provides the following features:
 * Stream does not store elements. It simply conveys elements from a source such as a data structure, an array, or an I/O channel, through a pipeline of computational operations.
-* Stream is functional in nature. Operations performed on a stream does not modify it's source. For example, filtering a Stream obtained from a collection produces a new Stream without the filtered elements, rather than removing elements from the source collection.
+* Stream is functional in nature. Operations performed on a stream does not modify its source. For example, filtering a Stream obtained from a collection produces a new Stream without the filtered elements, rather than removing elements from the source collection.
 * Stream is lazy and evaluates code only when required.
 * The elements of a stream are only visited once during the life of a stream. Like an Iterator, a new stream must be generated to revisit the same elements of the source.
 
 You can use Stream to _filter, collect, print,_ and convert from one data structure to other etc.
 
+## 2. Stream API's with Examples
+
 Let's explore Stream API's with examples
 
-## Java Example: Filtering Collection without using Stream
-In the following example, we are filtering data without using stream. This approach we are used before the stream package was released.
-First create _Product_ class, which is used in below examples :
+## 2.1 Java Example: Filtering Collection without using Stream
+In the following example, we are filtering data without using a stream. This approach we are used before the stream package was released.
+First create a _Product_ class, which is used in below examples :
 ```java
 public class Product {
     private int id;
@@ -44,7 +46,7 @@ public class Product {
     }
 }
 ```
-Let's first discuss without using Stream API's examples then we will create same examples using Stream API's.
+Let's first discuss without using Stream API's examples then we will create the same examples using Stream API's.
 
 ```java
 import java.util.ArrayList;
@@ -85,9 +87,9 @@ public class JavaWithoutStreamExample {
 
 }
 ```
-## Java Stream Example: Filtering Collection by using Stream
+## 2.2 Java Stream Example: Filtering Collection by using Stream
 
-Here, we are filtering data by using stream. You can see that code is optimized and maintained. Stream provides fast execution.
+Here, we are filtering data by using stream. You can see that code is optimized and maintained. The stream provides fast execution.
 ```java
 
 import java.util.ArrayList;
@@ -119,7 +121,7 @@ public class JavaStreamExample {
  }
 }
 ```
-## Java Stream Example: Filtering and Iterating Collection
+## 2.3 Java Stream Example: Filtering and Iterating Collection
 ```java
 In the following example, we are using filter() method. Here, you can see the code is optimized and very concise.
 public class FilteringAndIteratingCollection {
@@ -137,9 +139,9 @@ public class FilteringAndIteratingCollection {
  }
 }
 ```
-## Java Stream Example: Sum by using Collectors Methods
+## 2.4 Java Stream Example: Sum by using Collectors Methods
 
-We can also use collectors to compute sum of numeric values. In the following example, we are using Collectors class and it?s specified methods to compute sum of all the product prices.
+We can also use collectors to compute a sum of numeric values. In the following example, we are using Collectors class and it?s specified methods to compute a sum of all the product prices.
 ```java
 public class SumByUsingCollectorsMethods {
  public static void main(String[] args) {  
@@ -158,7 +160,7 @@ public class SumByUsingCollectorsMethods {
     }  
 }
 ```
-## Java Stream Example: Find Max and Min Product Price
+## 2.5 Java Stream Example: Find Max and Min Product Price
 Following example finds min and max product price by using stream. It provides a convenient way to find values without using imperative approach.
 ```java
 public class FindMaxAndMinMethods {
@@ -186,7 +188,7 @@ public class FindMaxAndMinMethods {
  }
 }
 ```
-## Java Stream Example: Convert List into Set
+## 2.6 Java Stream Example: Convert List into Set
 ```java
 public class ConvertListToSet {
  public static void main(String[] args) {
@@ -208,7 +210,7 @@ public class ConvertListToSet {
  }
 }
 ```
-## Java Stream Example: Convert List into Map
+## 2.7 Java Stream Example: Convert List into Map
 ```java
 public class ConvertListToMap {
  public static void main(String[] args) {
@@ -228,7 +230,7 @@ public class ConvertListToMap {
  }
 }
 ```
-## Using Method References in Stream Examples
+## 2.8 Using Method References in Stream Examples
 ```java
 public class MethodReferenceInStream {
  public static void main(String[] args) {
