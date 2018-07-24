@@ -1,3 +1,4 @@
+## 1. Functional Interfaces Overview
 1. An Interface that contains exactly one abstract method is known as a _functional interface_.
 
 1. It can have any number of default, static methods but can contain only one abstract method. It can also declare methods of the object class.
@@ -8,12 +9,12 @@
 
 1. The Java API has many one-method interfaces such as _Runnable, Callable, Comparator, ActionListener_ and others. They can be implemented and instantiated using anonymous class syntax.
 
-## Example for Custom Functional Interface 
+## 2. Example of Custom Functional Interface 
 Create a custom _Sayable_ interface is a functional interface annotated with _@FunctionalInterface_.
 
 _@FunctionalInterface_ annotation indicates that interface is a functional interface and contains exactly one abstract method.
 
-### Custom Functional Interface Example
+### 2.1 Custom Functional Interface Example
 Let's create Sayable interface annotated with @FunctionalInterface annotation.
 ```java
 @FunctionalInterface  
@@ -38,7 +39,7 @@ public class FunctionalInterfacesExample {
     }
 }
 ```
-## Java 8 Predefined-Functional Interfaces
+## 3. Java 8 Predefined-Functional Interfaces
 Java 8 provides predefined functional interfaces to deal with functional programming by using lambda and method references.
 ### Predefined-Functional Interfaces Examples
 Let's see few examples using Java Predefined-Functional Interfaces.
@@ -72,7 +73,7 @@ public class Person {
     }
 }
 ```
-### Predicate 
+### 3.1 Predicate 
 1. We need a function for checking a condition. A Predicate is one such function accepting a single argument to evaluate to a boolean result.
 2. It has a single method test which returns the boolean value. 
 
@@ -121,7 +122,7 @@ public class PredicateExample {
     }
 }
 ```
-## Function
+## 3.2 Function
 It represents a function that accepts one argument and returns a result.
 
 **Function interface from JDK 8 :**
@@ -146,7 +147,7 @@ public interface Function<T, R> {
     }
 }
 ```
-Function Example :
+**Function Example :**
 ```java
 import java.util.function.Function;
 
@@ -224,7 +225,7 @@ class PersonDTO {
     }
 }
 ```
-## Supplier
+## 3.3 Supplier
 Represents a supplier of results.
 
 **Supplier interface from JDK 8 :**
@@ -240,7 +241,7 @@ public interface Supplier<T> {
     T get();
 }
 ```
-Supplier Example :
+**Supplier Example :**
 ```java
 import java.util.function.Supplier;
 
@@ -257,7 +258,7 @@ public class SuppliersExample {
  }
 }
 ```
-Consumer
+## 3.4 Consumer
 It represents an operation that accepts a single argument and returns no result.
 
 **Consumer interface from JDK 8 :**
@@ -275,7 +276,7 @@ public interface Consumer<T> {
  }
 }
 ```
-Consumer Example : 
+**Consumer Example : **
 ```java
 public class ConsumersExample {
 
@@ -307,7 +308,7 @@ _BiFunction_ has both arguments and a return type generified, while _ToDoubleBiF
 
 Let’s use a _BiFunction_ implementation that receives a key and an old value to calculate a new value for the salary and return it.
 
-## BiFunction
+## 3.5 BiFunction
 It represents a function that accepts two arguments and returns a a result.
 
 **BiFunction interface from JDK 8 :**
@@ -324,7 +325,7 @@ public interface BiFunction<T, U, R> {
  }
 }
 ```
-BiFunction Example :
+**BiFunction Example :**
 ```java
 public class BiFunctionExample {
 
@@ -341,7 +342,7 @@ public class BiFunctionExample {
  }
 }
 ```
-## BiConsumer
+## 3.6 BiConsumer
 It represents an operation that accepts two input arguments and returns no result.
 
 **BiConsumer interface from JDK 8 :**
@@ -359,7 +360,7 @@ public interface BiConsumer<T, U> {
  }
 }
 ```
-BiConsumer Example :
+**BiConsumer Example :**
 ```java
 public class BiFunctionExample {
 
@@ -376,3 +377,6 @@ public class BiFunctionExample {
  }
 }
 ```
+You can also define your own custom functional interface. Following is the list of functional interface which are placed in _java.util.function_ package.
+
+Apart from I explained few interfaces above, remaining interfaces you can try to implement (Consider it is an exercise).
