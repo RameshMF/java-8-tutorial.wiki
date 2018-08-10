@@ -385,5 +385,5 @@ August 10, 2018
 10-Aug-2018
 10-08-2018
 ```
-
-Please write comments if you find anything incorrect, or you want to share more information about the topic discussed above.
+## References
+https://docs.oracle.com/javase/8/docs/api/java/time/LocalDate.html
