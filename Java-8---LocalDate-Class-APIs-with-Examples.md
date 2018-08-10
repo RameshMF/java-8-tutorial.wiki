@@ -40,7 +40,7 @@ _LocalDate_ Class provides lots of APIs/Methods to deal with local dates, in thi
 
 ## 1. LocalDate APIs to Create the Current Date and Specific Date
 
-LocalDate class provides below APIs to create current and specific date using Localdate
+LocalDate class provides below APIs to create current and specific date using LocalDate class.
 * _static LocalDate	now()_ - Obtains the current date from the system clock in the default time-zone.
 * _static LocalDate	now(Clock clock)_ - Obtains the current date from the specified clock.
 * _static LocalDate	now(ZoneId zone)_ - Obtains the current date from the system clock in the specified time-zone.
@@ -326,6 +326,8 @@ public class LocalDateExamples {
 	}
 
 }
+```
+Output:
 ```
 2017-05-03
 2017-05-12
