@@ -6,21 +6,22 @@ The java.time.LocalDateTime class is an immutable class which represents a date-
 
 This class does not store and represent time-zone. Instead, it is a description of the date-time which can be viewed as year-month-day-hour-minute-second.
 ## LocalDateTime APIs/Methods
+### LocalDateTime APIs to Current Date-Time and Specific Date-Time Object
 * _static LocalDateTime	now()_ - Obtains the current date-time from the system clock in the default time-zone.
 * _static LocalDateTime	now(Clock clock)_ - Obtains the current date-time from the specified clock.
 * _static LocalDateTime	now(ZoneId zone)_ - Obtains the current date-time from the system clock in the specified time-zone.
-
+### LocalDateTime APIs to get year, month, day from LocalDateTime
 * _int	getYear()_ - Gets the year field.
 * _Month	getMonth()_ - Gets the month-of-year field using the Month enum.
 * _int	getDayOfMonth()_ - Gets the day-of-month field.
 * _DayOfWeek	getDayOfWeek()_ - Gets the day-of-week field, which is an enum DayOfWeek.
 * _int	getDayOfYear()_ - Gets the day-of-year field.
-
+### LocalDateTime APIs to get Hour, Minute, Second from LocalDateTime
 * _int	getHour()_ - Gets the hour-of-day field.
 * _int	getMinute()_ - Gets the minute-of-hour field.
 * _int	getNano()_ - Gets the nano-of-second field.
 * _int	getSecond()_ - Gets the second-of-minute field.
-
+### LocalDateTime APIs to add or subtract years, months, days, hours, minutes and seconds to LocalDateTime
 * _LocalDateTime	plusDays(long days)_ - Returns a copy of this LocalDateTime with the specified number of days added.
 * _LocalDateTime	plusHours(long hours)_ - Returns a copy of this LocalDateTime with the specified number of hours added.
 * _LocalDateTime	plusMinutes(long minutes)_ - Returns a copy of this LocalDateTime with the specified number of minutes added.
@@ -37,14 +38,14 @@ This class does not store and represent time-zone. Instead, it is a description 
 * _LocalDateTime	minusSeconds(long seconds)_ - Returns a copy of this LocalDateTime with the specified number of seconds subtracted.
 * _LocalDateTime	minusWeeks(long weeks)_ - Returns a copy of this LocalDateTime with the specified number of weeks subtracted.
 * _LocalDateTime	minusYears(long years)_ - Returns a copy of this LocalDateTime with the specified number of years subtracted.
-
+### LocalDateTime APIs to compare LocalDateTime objects in Java
 * _boolean	isAfter(ChronoLocalDateTime<?> other)_ - Checks if this date-time is after the specified date-time.
 * _boolean	isBefore(ChronoLocalDateTime<?> other)_ - Checks if this date-time is before the specified date-time.
 * _boolean	isEqual(ChronoLocalDateTime<?> other)_ - Checks if this date-time is equal to the specified date-time.
 * _int	compareTo(ChronoLocalDateTime<?> other)_ - Compares this date-time to another date-time.
-
+### LocalDateTime API to convert from LocalDateTime to LocalDate in Java
 * _LocalDate	toLocalDate()_ - Gets the LocalDate part of this date-time.
-
+### LocalDateTime APIs to convert from LocalDateTime to LocalTime in Java
 * _LocalTime	toLocalTime()_ - Gets the LocalTime part of this date-time.
 
 ## LocalDateTime APIs to Current Date-Time and Specific Date-Time Object
@@ -216,10 +217,10 @@ Subtraction of Seconds : 2018-08-10T18:13:53.385
 ```
 ## LocalDateTime APIs to compare LocalDateTime objects in Java
 LocalDateTime class provides below APIs compare LocalDateTime objects in Java.
-_boolean	isAfter(ChronoLocalDateTime<?> other)_ - Checks if this date-time is after the specified date-time.
-_boolean	isBefore(ChronoLocalDateTime<?> other)_ - Checks if this date-time is before the specified date-time.
-_boolean	isEqual(ChronoLocalDateTime<?> other)_ - Checks if this date-time is equal to the specified date-time.
-_int	compareTo(ChronoLocalDateTime<?> other)_ - Compares this date-time to another date-time.
+* _boolean	isAfter(ChronoLocalDateTime<?> other)_ - Checks if this date-time is after the specified date-time.
+* _boolean	isBefore(ChronoLocalDateTime<?> other)_ - Checks if this date-time is before the specified date-time.
+* _boolean	isEqual(ChronoLocalDateTime<?> other)_ - Checks if this date-time is equal to the specified date-time.
+* _int	compareTo(ChronoLocalDateTime<?> other)_ - Compares this date-time to another date-time.
 
 ```java
 import java.time.LocalDateTime;
@@ -270,7 +271,7 @@ dateTime1 is equal to dateTime3
 
 ## LocalDateTime API to convert from LocalDateTime to LocalDate in Java
 LocalDateTime class provides below APIs to convert from LocalDateTime to LocalDate in Java.
-__LocalDate	toLocalDate()_ - Gets the LocalDate part of this date-time._
+* _LocalDate	toLocalDate()_ - Gets the LocalDate part of this date-time.
 
 ```java
 import java.time.LocalDate;
@@ -300,7 +301,7 @@ Output:
 
 ## LocalDateTime APIs to convert from LocalDateTime to LocalTime in Java
 LocalDateTime class provides below APIs to convert from LocalDateTime to LocalTime in Java.
-_LocalTime	toLocalTime()_ - Gets the LocalTime part of this date-time.
+* _LocalTime	toLocalTime()_ - Gets the LocalTime part of this date-time.
 ```java
 import java.time.LocalDateTime;
 import java.time.LocalTime;
