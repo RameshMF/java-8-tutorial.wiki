@@ -5,7 +5,7 @@ The java.time.LocalTime class is an immutable class which represents a time with
 In this post, we will discuss important APIs of LocalTime Class with examples.
 
 ## LocalTime Class Method Summary
-## Methods to create a LocalTime object
+### Methods to create a LocalTime object
 * _static LocalTime	now()_ - Obtains the current time from the system clock in the default time-zone.
 * _static LocalTime	now(Clock clock)_ - Obtains the current time from the specified clock.
 * _static LocalTime	now(ZoneId zone)_ - Obtains the current time from the system clock in the specified time-zone.
