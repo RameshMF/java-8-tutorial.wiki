@@ -40,7 +40,7 @@ _LocalDate_ Class provides lots of APIs/Methods to deal with local dates, in thi
 
 ## 1. LocalDate APIs to Create the Current Date and Specific Date
 
-LocalDate provides below APIs to create current and specific date using Localdate
+LocalDate class provides below APIs to create current and specific date using Localdate
 * _static LocalDate	now()_ - Obtains the current date from the system clock in the default time-zone.
 * _static LocalDate	now(Clock clock)_ - Obtains the current date from the specified clock.
 * _static LocalDate	now(ZoneId zone)_ - Obtains the current date from the system clock in the specified time-zone.
@@ -88,7 +88,7 @@ Output:
 1991-12-24
 ```
 ## LocalDate APIs to get Year, Month, Day from LocalDate
-LocalDate provides below APIs to get year, month and day respectively.
+LocalDate class provides below APIs to get year, month and day respectively.
 * _Month	getMonth()_ - Gets the month-of-year field using the Month enum.
 * _int	getMonthValue()_ - Gets the month-of-year field from 1 to 12.
 * _int	getYear()_ - Gets the year field.
@@ -122,8 +122,8 @@ Day of Month : 10
 Day of Week : FRIDAY
 Day of Year : 222
 ```
-3. LocalDate APIs to Add or Subtract Days, Months, Weeks and Years to LocalDate
-LocalDate Class provides below APIs to add or subtract Days, Months, Weeks and Years to LocalDate.
+## 3. LocalDate APIs to Add or Subtract Days, Months, Weeks and Years to LocalDate
+LocalDate class provides below APIs to add or subtract Days, Months, Weeks and Years to LocalDate.
 * _LocalDate	plusDays(long daysToAdd)_ - Returns a copy of this LocalDate with the specified number of days added.
 * _LocalDate	plusMonths(long monthsToAdd)_ - Returns a copy of this LocalDate with the specified number of months added.
 * _LocalDate	plusWeeks(long weeksToAdd)_ - Returns a copy of this LocalDate with the specified number of weeks added.
@@ -167,7 +167,7 @@ Subtraction of months : 2017-05-10
 Subtraction of weeks : 2017-09-29
 Subtraction of years : 2013-08-10
 ```
-4. LocalDate APIs to compare LocalDate objects
+## 4. LocalDate APIs to compare LocalDate objects
 LocalDate class provides below APIs to compate LocalDate objects in Java.
 * _boolean	isAfter(ChronoLocalDate other)_ - Checks if this date is after the specified date.
 * _boolean	isBefore(ChronoLocalDate other)_ - Checks if this date is before the specified date.
@@ -212,7 +212,7 @@ localDate1 and localDate2 are not equal
 localDate2 comes after localDate3
 localDate3 comes before localDate1
 ```
-5. LocalDate APIs to Get Number of Days from Month or Year from LocalDate
+## 5. LocalDate APIs to Get Number of Days from Month or Year from LocalDate
 LocalDate class provides below APIs to get number of days from Month or Year from LocalDate.
 * _int	lengthOfMonth()_ - Returns the length of the month represented by this date.
 * _int	lengthOfYear()_ - Returns the length of the year represented by this date.
@@ -333,7 +333,7 @@ public class LocalDateExamples {
 2017-01-12
 2017-01-12
 ```
-8. LocalDate APIs to Convert LocalDate to String in java
+## 8. LocalDate APIs to Convert LocalDate to String in java
 LocalDate class provides below API to convert from LocalDate to String in Java.
 * _String	format(DateTimeFormatter formatter)_ - Formats this date using the specified formatter.
 ```java
