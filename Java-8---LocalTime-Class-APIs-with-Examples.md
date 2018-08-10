@@ -5,42 +5,49 @@ The java.time.LocalTime class is an immutable class which represents a time with
 In this post, we will discuss important APIs of LocalTime Class with examples.
 
 ## LocalTime Class Method Summary
+## Methods to create a LocalTime object
+* _static LocalTime	now()_ - Obtains the current time from the system clock in the default time-zone.
+* _static LocalTime	now(Clock clock)_ - Obtains the current time from the specified clock.
+* _static LocalTime	now(ZoneId zone)_ - Obtains the current time from the system clock in the specified time-zone.
 
-_static LocalTime	now()_ - Obtains the current time from the system clock in the default time-zone.
-_static LocalTime	now(Clock clock)_ - Obtains the current time from the specified clock.
-_static LocalTime	now(ZoneId zone)_ - Obtains the current time from the system clock in the specified time-zone.
+### Methods to get Hour, Minute, Second from LocalTime
+* _int	getHour()_ - Gets the hour-of-day field.
+* _int	getMinute()_ - Gets the minute-of-hour field.
+* _int	getNano()_ - Gets the nano-of-second field.
+* _int	getSecond()_ - Gets the second-of-minute field.
 
-_int	getHour()_ - Gets the hour-of-day field.
-_int	getMinute()_ - Gets the minute-of-hour field.
-_int	getNano()_ - Gets the nano-of-second field.
-_int	getSecond()_ - Gets the second-of-minute field.
+### Methods to add or subtract hours, minutes and seconds to LocalTime
+* _LocalTime	plusHours(long hoursToAdd)_ - Returns a copy of this LocalTime with the specified number of hours added.
+* _LocalTime	plusMinutes(long minutesToAdd)_ - Returns a copy of this LocalTime with the specified number of minutes added.
+* _LocalTime	plusNanos(long nanosToAdd)_ - Returns a copy of this LocalTime with the specified number of nanoseconds added.
+* _LocalTime	plusSeconds(long secondstoAdd)_ - Returns a copy of this LocalTime with the specified number of seconds added.
+* _LocalTime	minusHours(long hoursToSubtract)_ - Returns a copy of this LocalTime with the specified number of hours subtracted.
+* _LocalTime	minusMinutes(long minutesToSubtract)_ - Returns a copy of this LocalTime with the specified number of minutes subtracted.
+* _LocalTime	minusNanos(long nanosToSubtract)_ - Returns a copy of this LocalTime with the specified number of nanoseconds subtracted.
+* _LocalTime	minusSeconds(long secondsToSubtract)_ - Returns a copy of this LocalTime with the specified number of seconds subtracted.
 
-_LocalTime	plusHours(long hoursToAdd)_ - Returns a copy of this LocalTime with the specified number of hours added.
-_LocalTime	plusMinutes(long minutesToAdd)_ - Returns a copy of this LocalTime with the specified number of minutes added.
-_LocalTime	plusNanos(long nanosToAdd)_ - Returns a copy of this LocalTime with the specified number of nanoseconds added.
-_LocalTime	plusSeconds(long secondstoAdd)_ - Returns a copy of this LocalTime with the specified number of seconds added.
-_LocalTime	minusHours(long hoursToSubtract)_ - Returns a copy of this LocalTime with the specified number of hours subtracted.
-_LocalTime	minusMinutes(long minutesToSubtract)_ - Returns a copy of this LocalTime with the specified number of minutes subtracted.
-_LocalTime	minusNanos(long nanosToSubtract)_ - Returns a copy of this LocalTime with the specified number of nanoseconds subtracted.
-_LocalTime	minusSeconds(long secondsToSubtract)_ - Returns a copy of this LocalTime with the specified number of seconds subtracted.
+### Methods to compare LocalTime objects in Java
+* _int	compareTo(LocalTime other)_ - Compares this time to another time.
+* _boolean	isAfter(LocalTime other)_ - Checks if this time is after the specified time.
+* _boolean	isBefore(LocalTime other)_ - Checks if this time is before the specified time.
 
-_int	compareTo(LocalTime other)_ - Compares this time to another time.
-_boolean	isAfter(LocalTime other)_ - Checks if this time is after the specified time.
-_boolean	isBefore(LocalTime other)_ - Checks if this time is before the specified time.
+### Methods to convert String to LocalTime in java
+* _static LocalTime	parse(CharSequence text)_ - Obtains an instance of LocalTime from a text string such as 10:15.
+* _static LocalTime	parse(CharSequence text, DateTimeFormatter formatter)_ - Obtains an instance of LocalTime from a text string using a specific formatter.
 
-_static LocalTime	parse(CharSequence text)_ - Obtains an instance of LocalTime from a text string such as 10:15.
-_static LocalTime	parse(CharSequence text, DateTimeFormatter formatter)_ - Obtains an instance of LocalTime from a text string using a specific formatter.
+### Method to convert LocalTime to String in java
+* _String	format(DateTimeFormatter formatter)_ - Formats this time using the specified formatter.
 
-_String	format(DateTimeFormatter formatter)_ - Formats this time using the specified formatter.
+* Reference: all the methods description available on [LocalTime JavaDoc](https://docs.oracle.com/javase/8/docs/api/java/time/LocalTime.html)
 
-Reference: all the methods description available on [LocalTime JavaDoc](https://docs.oracle.com/javase/8/docs/api/java/time/LocalTime.html)
+Let's discuss above each method with examples.
 
-1. LocalTime APIs to Create the Current Time and Specific Time
+## 1. LocalTime Methods to Create the Current Time and Specific Time
 LocalTime class provides below APIs to current time and specific time object respectively.
 
-_static LocalTime	now()_ - Obtains the current time from the system clock in the default time-zone.
-_static LocalTime	now(Clock clock)_ - Obtains the current time from the specified clock.
-_static LocalTime	now(ZoneId zone)_ - Obtains the current time from the system clock in the specified time-zone.
+* _static LocalTime	now()_ - Obtains the current time from the system clock in the default time-zone.
+* _static LocalTime	now(Clock clock)_ - Obtains the current time from the specified clock.
+* _static LocalTime	now(ZoneId zone)_ - Obtains the current time from the system clock in the specified time-zone.
 
 ```java
 import java.time.Clock;
@@ -77,7 +84,7 @@ Output:
 17:38:35.350
 18:38:35.350
 ```
-2. How to get Hour, Minute, Second from LocalTime
+## 2. LocalTime Methods get Hour, Minute, Second from LocalTime
 LocalTime class provides below APIs to get Hour, Minute, Second from LocalTime.
 _int	getHour()_ - Gets the hour-of-day field.
 _int	getMinute()_ - Gets the minute-of-hour field.
@@ -110,7 +117,7 @@ Gets the minute-of-hour field : 40
 Gets the second-of-minute field : 30
 Gets the nano-of-second field : 182000000
 ```
-## 3. How to add or subtract hours, minutes and seconds to LocalTime
+## 3. LocalTime Methods to add or subtract hours, minutes and seconds to LocalTime
 LocalTime class provides below APIs to add or subtract hours, minutes and seconds to LocalTime.
 _LocalTime	plusHours(long hoursToAdd)_ - Returns a copy of this LocalTime with the specified number of hours added.
 _LocalTime	plusMinutes(long minutesToAdd)_ - Returns a copy of this LocalTime with the specified number of minutes added.
@@ -162,7 +169,7 @@ Subtraction  of Minutes : 17:11:55.127
 Subtraction  of Seconds : 17:41:35.127
 Subtraction  of Nanos : 17:41:55.126940
 ```
-## 4. How to compare LocalTime objects in Java
+## 4. LocalTime Methods to compare LocalTime objects in Java
 LocalTime class provides below APIs to compare LocalTime objects in Java.
 _int	compareTo(LocalTime other)_ - Compares this time to another time.
 _boolean	isAfter(LocalTime other)_ - Checks if this time is after the specified time.
@@ -207,7 +214,7 @@ localTime1 and localTime2 are equal
 localTime2 comes before localTime3
 localTime3 comes after localTime1
 ```
-## 5. How to convert String to LocalTime in java
+## 5. LocalTime Methods to convert String to LocalTime in java
 LocalTime class provides below APIs to convert String to LocalTime in java.
 _static LocalTime	parse(CharSequence text)_ - Obtains an instance of LocalTime from a text string such as 10:15.
 _static LocalTime	parse(CharSequence text, DateTimeFormatter formatter)_ - Obtains an instance of LocalTime from a text string using a specific formatter.
@@ -251,7 +258,7 @@ Output:
 22:45:30
 10:45:30
 ```
-How to convert LocalTime to String in java
+## 6. LocalTime Methods to convert LocalTime to String in java
 LocalTime class provides below API to convert LocalTime to String in java.
 _String	format(DateTimeFormatter formatter)_ - Formats this time using the specified formatter.
 ```java
