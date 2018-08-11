@@ -54,6 +54,11 @@ import java.time.Clock;
 import java.time.LocalTime;
 import java.time.ZoneId;
 
+/**
+ * Program to demonstrate LocalTime Class APIs.
+ * @author javaguides.net
+ *
+ */
 public class LocalTimeExample {
 	
 	public static void main(String[] args) {
@@ -94,6 +99,11 @@ LocalTime class provides below APIs to get Hour, Minute, Second from LocalTime.
 ```java
 import java.time.LocalTime;
 
+/**
+ * Program to demonstrate LocalTime Class APIs.
+ * @author javaguides.net
+ *
+ */
 public class LocalTimeExample {
 	
 	public static void main(String[] args) {
@@ -132,6 +142,11 @@ LocalTime class provides below APIs to add or subtract hours, minutes and second
 
 import java.time.LocalTime;
 
+/**
+ * Program to demonstrate LocalTime Class APIs.
+ * @author javaguides.net
+ *
+ */
 public class LocalTimeExample {
 	
 	public static void main(String[] args) {
@@ -177,6 +192,11 @@ LocalTime class provides below APIs to compare LocalTime objects in Java.
 ```java
 import java.time.LocalTime;
 
+/**
+ * Program to demonstrate LocalTime Class APIs.
+ * @author javaguides.net
+ *
+ */
 public class LocalTimeExample {
 	
 	public static void main(String[] args) {
@@ -222,6 +242,11 @@ LocalTime class provides below APIs to convert String to LocalTime in java.
 import java.time.LocalTime;
 import java.time.format.DateTimeFormatter;
 
+/**
+ * Program to demonstrate LocalTime Class APIs.
+ * @author javaguides.net
+ *
+ */
 public class LocalTimeExample {
 	
 	public static void main(String[] args) {
@@ -265,6 +290,11 @@ LocalTime class provides below API to convert LocalTime to String in java.
 import java.time.LocalTime;
 import java.time.format.DateTimeFormatter;
 
+/**
+ * Program to demonstrate LocalTime Class APIs.
+ * @author javaguides.net
+ *
+ */
 public class LocalTimeExample {
 	
 	public static void main(String[] args) {
