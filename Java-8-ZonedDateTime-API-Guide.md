@@ -61,6 +61,8 @@ Methods inherited from interface java.time.chrono.ChronoZonedDateTime
 ### ZonedDateTime APIs to convert or format ZonedDateTime to String in Java
 * _String	format(DateTimeFormatter formatter)_ - Formats this date-time using the specified formatter.
 
+Let's discuss each ZonedDateTime API with examples.
+
 ## ZonedDateTime APIs to Create a ZonedDateTime object in Java
 ZonedDateTime class provides below APIs to create the current and specific date-time object with zone information as follows.
 * _static ZonedDateTime	now()_ - Obtains the current date-time from the system clock in the default time-zone.
