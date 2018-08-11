@@ -4,7 +4,7 @@
 
 In this guide, we will discuss few useful and important APIs that ZonedDateTime class provides.
 ## ZonedDateTime APIs/Methods
-
+### ZonedDateTime APIs to Create a ZonedDateTime object in Java
 * _static ZonedDateTime	now()_ - Obtains the current date-time from the system clock in the default time-zone.
 * _static ZonedDateTime	now(Clock clock)_ - Obtains the current date-time from the specified clock.
 * _static ZonedDateTime	now(ZoneId zone)_ - Obtains the current date-time from the system clock in the specified time-zone.
@@ -12,11 +12,12 @@ In this guide, we will discuss few useful and important APIs that ZonedDateTime 
 * _static ZonedDateTime	of(LocalDate date, LocalTime time, ZoneId zone)_ - Obtains an instance of ZonedDateTime from a local date and time.
 * _static ZonedDateTime	of(LocalDateTime localDateTime, ZoneId zone)_ - Obtains an instance of ZonedDateTime from a local date-time.
 
+### ZonedDateTime APIs to get LocalDateTime, LocalDate, LocalTime and OffsetDateTime from ZonedDateTime
 * _LocalDate	toLocalDate()_ - Gets the LocalDate part of this date-time.
 * _LocalDateTime	toLocalDateTime()_ - Gets the LocalDateTime part of this date-time.
 * _LocalTime	toLocalTime()_ - Gets the LocalTime part of this date-time.
 * _OffsetDateTime	toOffsetDateTime()_ - Converts this date-time to an OffsetDateTime.
-
+### ZonedDateTime APIs to get year, month, day from ZonedDateTime
 * _int	getDayOfMonth()_ - Gets the day-of-month field.
 * DayOfWeek	getDayOfWeek() - Gets the day-of-week field, which is an enum DayOfWeek.
 * _int	getDayOfYear()_ - Gets the day-of-year field.
@@ -25,12 +26,12 @@ In this guide, we will discuss few useful and important APIs that ZonedDateTime 
 * _ZoneOffset	getOffset()_ - Gets the zone offset, such as '+01:00'.
 * _int	getYear()_ - Gets the year field.
 
-
+### ZonedDateTime APIs to get Hour, Minute, Second from ZonedDateTime
 * _int	getHour()_ - Gets the hour-of-day field.
 * _int	getMinute()_ - Gets the minute-of-hour field.
 * _int	getSecond()_ - Gets the second-of-minute field.
 * _int	getNano()_ - Gets the nano-of-second field.
-
+### ZonedDateTime APIs to add or subtract years, months, days, hours, minutes and seconds to ZonedDateTime
 * _ZonedDateTime	plusDays(long days)_ - Returns a copy of this ZonedDateTime with the specified number of days added.
 * _ZonedDateTime	plusHours(long hours)_ - Returns a copy of this ZonedDateTime with the specified number of hours added.
 * _ZonedDateTime	plusMinutes(long minutes)_ - Returns a copy of this ZonedDateTime with the specified number of minutes added.
@@ -48,16 +49,16 @@ In this guide, we will discuss few useful and important APIs that ZonedDateTime 
 * _ZonedDateTime	minusWeeks(long weeks)_ - Returns a copy of this ZonedDateTime with the specified number of weeks subtracted.
 * _ZonedDateTime	minusYears(long years)_ - Returns a copy of this ZonedDateTime with the specified number of years subtracted.
 
-
+### ZonedDateTime APIs to compare ZonedDateTime objects in Java
 Methods inherited from interface java.time.chrono.ChronoZonedDateTime 
 * _default boolean	isAfter(ChronoZonedDateTime<?> other)_ - Checks if the instant of this date-time is after that of the specified date-time.
 * _default boolean	isBefore(ChronoZonedDateTime<?> other)_ - Checks if the instant of this date-time is before that of the specified date-time.
 * _default boolean	isEqual(ChronoZonedDateTime<?> other)_ - Checks if the instant of this date-time is equal to that of the specified date-time.
 * _default int	compareTo(ChronoZonedDateTime<?> other)_ - Compares this date-time to another date-time, including the chronology.
-
+### ZonedDateTime APIs to convert or parse String to ZonedDateTime in Java
 * _static ZonedDateTime	parse(CharSequence text)_ - Obtains an instance of ZonedDateTime from a text string such as 2007-12-03T10:15:30+01:00[Europe/Paris].
 * _static ZonedDateTime	parse(CharSequence text, DateTimeFormatter formatter)_ - Obtains an instance of ZonedDateTime from a text string using a specific formatter.
-
+### ZonedDateTime APIs to convert or format ZonedDateTime to String in Java
 * _String	format(DateTimeFormatter formatter)_ - Formats this date-time using the specified formatter.
 
 ## ZonedDateTime APIs to Create a ZonedDateTime object in Java
@@ -117,7 +118,7 @@ Output:
 2017-05-12T05:45+01:00[Europe/London]
 ```
 
-## ZonedDateTime APIs to get LocalDateTime, LocalDate, LocalTime, OffsetDateTime and Instant from ZonedDateTime
+## ZonedDateTime APIs to get LocalDateTime, LocalDate, LocalTime and OffsetDateTime from ZonedDateTime
 ZonedDateTime class provides below APIs to get instance of LocalDateTime, LocalDate, LocalTime, OffsetDateTime and Instant from ZonedDateTime class.
 
 * _LocalDate	toLocalDate()_ - Gets the LocalDate part of this date-time.
