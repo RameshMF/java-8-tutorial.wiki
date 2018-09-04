@@ -2,7 +2,7 @@ In this article, we will discuss 8 different ways of creating a Stream object in
 
 There are many ways to create a stream instance of different sources such Collections, Arrays, File etc. Once created, the instance will not modify its source, therefore allowing the creation of multiple instances from a single source.
 
-1. Empty Stream
+## 1. Empty Stream
 The empty() method should be used in case of a creation of an empty stream:
 ```java
 Stream<String> stream = Stream.empty();
@@ -14,7 +14,7 @@ public Stream<String> streamOf(List<String> list) {
     return list == null || list.isEmpty() ? Stream.empty() : list.stream();
 }
 ```
-2. From Collections
+## 2. From Collections
 Stream can be created of any type of Collection (Collection, List, Set):
 ```java
 import java.io.IOException;
@@ -57,7 +57,7 @@ Hibernate
 J2EE
 Spring
 ```
-3. From Arrays
+## 3. From Arrays
 Array can be a source of a Stream or Array can be create from existing array or of a part of an array: 
 ```java
 import java.io.IOException;
@@ -92,7 +92,7 @@ c
 b
 c
 ```
-4. From Stream.builder()
+## 4. From Stream.builder()
 When a builder is used the desired type should be additionally specified in the right part of the statement, otherwise, the build() method will create an instance of the Stream<Object>:
 ```java
 Stream<String> streamBuilder = Stream.<String>builder().add("a").add("b").add("c").build();
@@ -104,7 +104,7 @@ a
 b
 c
 ```
-5. From Stream.generate()
+## 5. From Stream.generate()
 ```java
 Stream<String> streamGenerated = Stream.generate(() -> "element").limit(10);
 streamGenerated.forEach(System.out::println);
@@ -117,7 +117,7 @@ element
 element
 element
 ```
-6. From Stream.iterate()
+## 6. From Stream.iterate()
 ```java
 Stream<Integer> streamIterated = Stream.iterate(1, n -> n + 2).limit(5);
 streamIterated.forEach(System.out::println);
@@ -130,7 +130,7 @@ Output:
 7
 9
 ```
-7. Stream of File
+## 7. Stream of File
 Java NIO class Files allows to generate a Stream<String> of a text file through the lines() method. Every line of the text becomes an element of the stream:
 ```java
 import java.io.IOException;
@@ -153,7 +153,7 @@ public class StreamCreationExamples {
 	}
 }
 ```
-8. Stream of Primitives
+## 8. Stream of Primitives
 As Stream<T> is a generic interface and there is no way to use primitives as a type parameter with generics, three new special interfaces were created: IntStream, LongStream, DoubleStream.
 
 Using the new interfaces alleviates unnecessary auto-boxing allows increased productivity:
