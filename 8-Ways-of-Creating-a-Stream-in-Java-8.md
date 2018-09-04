@@ -1,4 +1,6 @@
-There are many ways to create a stream instance of different sources. Once created, the instance will not modify its source, therefore allowing the creation of multiple instances from a single source.
+In this article, we will discuss 8 different ways of creating a Stream object in Java 8.
+
+There are many ways to create a stream instance of different sources such Collections, Arrays, File etc. Once created, the instance will not modify its source, therefore allowing the creation of multiple instances from a single source.
 
 1. Empty Stream
 The empty() method should be used in case of a creation of an empty stream:
