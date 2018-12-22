@@ -4,7 +4,7 @@ The Clock class was added in Java 8 and provides access to an instant in time us
 
 Instances of this class are used to find the current instant, which can be interpreted using the stored time-zone to find the current date and time. As such, a clock can be used instead of System.currentTimeMillis() and TimeZone.getDefault().
 
-### Clock Class Diagram
+## Clock Class Diagram
 
 The below class diagram shows a list of methods that the Clock class provides.
 
