@@ -15,20 +15,22 @@ diagram here
 
 ## Java DayOfWeek Enum Methods/APIs with Examples
 ### DayOfWeek Enum Methods/APIs
-Temporal	adjustInto(Temporal temporal) - Adjusts the specified temporal object to have this day-of-week.
-static DayOfWeek	from(TemporalAccessor temporal) - Obtains an instance of DayOfWeek from a temporal object.
-int	get(TemporalField field) - Gets the value of the specified field from this day-of-week as an int.
-String	getDisplayName(TextStyle style, Locale locale) - Gets the textual representation, such as 'Mon' or 'Friday'.
-long	getLong(TemporalField field) - Gets the value of the specified field from this day-of-week as a long.
-int	getValue() - Gets the day-of-week int value.
-boolean	isSupported(TemporalField field) - Checks if the specified field is supported.
-DayOfWeek	minus(long days) - Returns the day-of-week that is the specified number of days before this one.
-static DayOfWeek	of(int dayOfWeek) - Obtains an instance of DayOfWeek from an int value.
-DayOfWeek	plus(long days) - Returns the day-of-week that is the specified number of days after this one.
-<R> R	query(TemporalQuery<R> query) - Queries this day-of-week using the specified query.
-ValueRange	range(TemporalField field) - Gets the range of valid values for the specified field.
-static DayOfWeek	valueOf(String name) - Returns the enum constant of this type with the specified name.
-static DayOfWeek[]	values() - Returns an array containing the constants of this enum type, in the order they are declared.
+Let's list all important DayOfWeek Enum methods and next section will shows it's usage with example.
+
+* Temporal	adjustInto(Temporal temporal) - Adjusts the specified temporal object to have this day-of-week.
+* static DayOfWeek	from(TemporalAccessor temporal) - Obtains an instance of DayOfWeek from a temporal object.
+* int	get(TemporalField field) - Gets the value of the specified field from this day-of-week as an int.
+* String	getDisplayName(TextStyle style, Locale locale) - Gets the textual representation, such as 'Mon' or 'Friday'.
+* long	getLong(TemporalField field) - Gets the value of the specified field from this day-of-week as a long.
+* int	getValue() - Gets the day-of-week int value.
+* boolean	isSupported(TemporalField field) - Checks if the specified field is supported.
+* DayOfWeek	minus(long days) - Returns the day-of-week that is the specified number of days before this one.
+* static DayOfWeek	of(int dayOfWeek) - Obtains an instance of DayOfWeek from an int value.
+* DayOfWeek	plus(long days) - Returns the day-of-week that is the specified number of days after this one.
+* <R> R	query(TemporalQuery<R> query) - Queries this day-of-week using the specified query.
+* ValueRange	range(TemporalField field) - Gets the range of valid values for the specified field.
+* static DayOfWeek	valueOf(String name) - Returns the enum constant of this type with the specified name.
+* static DayOfWeek[]	values() - Returns an array containing the constants of this enum type, in the order they are declared.
 
 ### DayOfWeek Enum Methods/APIs Examples
 Let's demonstrates the usage of a few important and commonly used DayOfWeek Enum methods with examples. In below DayOfWeekMethodExamples class, each method name describes the DayOfWeek Enum method and it's usage. Please refer above section of description of each method.
